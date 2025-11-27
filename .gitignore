@@ -1,0 +1,19 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs and generated data
+logs/
+models/
+
+# Local environment files
+.env
+.env.*
+
+# Misc
+.DS_Store

@@ -1,0 +1,20 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+
+# Quantization
+bitsandbytes>=0.41.0
+optimum>=1.14.0
+
+# Web interface
+flask>=3.0.0
+
+# Metrics and monitoring
+psutil>=5.9.0
+pynvml>=11.5.0; platform_system == "Linux"
+
+# Utilities
+pyyaml>=6.0
+numpy>=1.24.0
+tqdm>=4.66.0

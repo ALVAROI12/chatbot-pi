@@ -1,0 +1,36 @@
+# Configuration for Edge Chatbot
+
+model:
+  name: "distilgpt2"  # Options: distilgpt2, TinyLlama/TinyLlama-1.1B-Chat-v1.0, microsoft/phi-1_5
+  max_length: 512
+  temperature: 0.7
+  top_p: 0.9
+  
+quantization:
+  enabled: true
+  dtype: "int8"  # Options: float16, int8, int4
+  
+cache:
+  strategy: "sliding_window"  # Options: baseline, sliding_window, quantized, paged
+  sliding_window:
+    size: 256
+  quantized:
+    level: "int8"  # int8, int4
+  paged:
+    page_size: 64
+    max_pages: 8
+
+interface:
+  type: "cli"  # Options: cli, web
+  web:
+    host: "0.0.0.0"
+    port: 5000
+    
+logging:
+  enabled: true
+  log_dir: "logs"
+  metrics:
+    - latency
+    - memory
+    - tokens_per_sec
+    - temperature

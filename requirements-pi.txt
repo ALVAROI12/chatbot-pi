@@ -1,0 +1,17 @@
+# Raspberry Pi optimized dependencies (requires Raspberry Pi OS 64-bit)
+torch>=2.0.0
+transformers>=4.35.0
+
+# Lightweight alternatives for Pi
+onnxruntime>=1.16.0
+
+# Web interface
+flask>=3.0.0
+
+# Metrics
+psutil>=5.9.0
+
+# Utilities
+pyyaml>=6.0
+numpy>=1.24.0
+tqdm>=4.66.0
